@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add eatsheesh server</title>
+<style>
+  body { font-family: sans-serif; background: #1e1e1e; color: #fff;
+         text-align: center; padding: 40px 20px; }
+  a.btn { display: inline-block; background: #5865f2; color: #fff;
+          padding: 14px 28px; border-radius: 8px; text-decoration: none;
+          font-size: 18px; margin: 20px 0; }
+  code { background: #333; padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <h2>Add eatsheesh to Minecraft</h2>
+  <a class="btn" id="add"
+     href="minecraft://?addExternalServer=eatsheesh|eatsheesh.mrlmc.xyz:19217">
+     Tap to add server</a>
+  <p>Didn't open? Add it manually:</p>
+  <p>Address: <code>eatsheesh.mrlmc.xyz</code><br>
+     Port: <code>19217</code></p>
+  <script>
+    setTimeout(function () {
+      window.location.href = document.getElementById("add").href;
+    }, 300);
+  </script>
+</body>
+</html>
